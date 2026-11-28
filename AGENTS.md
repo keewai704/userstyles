@@ -1,9 +1,9 @@
 # userstyles
 
 Stylus userstyles that give websites the same transparent glass look as Zen's
-translucent browser chrome. Each file in `styles/` is installed into Stylus from
-`http://127.0.0.1:8731/<file>.user.css` (served by the `Serve styles` project
-script), so Stylus live-reloads it after edits.
+translucent browser chrome. Stylus installs each file in `styles/` from
+`https://raw.githubusercontent.com/keewai704/userstyles/main/styles/<file>.user.css`
+and updates it when `@version` increases on `main`.
 
 When the user sends only a URL, write or update the style for that site.
 
@@ -32,7 +32,8 @@ When the user sends only a URL, write or update the style for that site.
    frames; run it with `content_execute_script`, then run `tools/probe.js`
    again. Repeat until no opaque surfaces, dark text, or hard borders remain
    outside intended elements. Finish with `python3 tools/preview.py --remove`.
-7. Bump `@version` on every change so Stylus picks it up, and commit.
+7. Bump `@version` on every change so Stylus picks it up, commit, and push
+   `main`. Give the user the raw URL of a new style to install.
 
 Screenshots composite transparency onto white, so judge from probe output, not
 from `tabs_capture_screenshot`.
