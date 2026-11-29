@@ -1,11 +1,12 @@
 /* ==UserStyle==
 @name         iCloud Mail transparent
 @namespace    citrus
-@version      1.2.0
+@version      1.2.1
 @description  Transparent glass UI for iCloud Mail
 ==/UserStyle== */
 
 @-moz-document url-prefix("https://www.icloud.com/mail"), url-prefix("https://www.icloud.com/applications/mail2/"), url-prefix("https://www-mail.icloud-sandbox.com/applications/mail2-message/") {
+  :root,
   html body,
   [data-appearance] {
     color-scheme: dark !important;
