@@ -1,0 +1,15 @@
+/* ==UserStyle==
+@name         YouTube transparent
+@namespace    citrus
+@version      1.0.0
+@description  Keep YouTube's cinematic lighting on the transparent page
+==/UserStyle== */
+
+@-moz-document domain("www.youtube.com") {
+  ytd-watch-flexy[is-dark-theme]:not([show-engagement-panel-scrim_]):not(.loading-player) #cinematics-container,
+  ytd-watch-grid[is-dark-theme]:not([show-engagement-panel-scrim_]):not(.loading-player) #cinematics-container,
+  ytd-watch-flexy[is-dark-theme] #cinematics,
+  ytd-watch-grid[is-dark-theme] #cinematics {
+    display: block !important;
+  }
+}
