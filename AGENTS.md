@@ -78,3 +78,10 @@ The window behind the page is dark and translucent; keep text light.
 
 Use `!important` on overrides, since site styles and inline styles win
 otherwise. Do not add comments to CSS beyond the UserStyle header.
+
+## Zen mods
+
+`mods/<id>/` holds Sine mods for Zen's own UI. `tools/install-mod.sh <id>`
+copies one into the Zen profile and registers it in Sine's `mods.json`; Zen
+loads it on the next restart. These are local mods, so the home-manager Sine
+module in `nixos-configuration` leaves them in place.
