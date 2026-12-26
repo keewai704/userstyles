@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         YouTube transparent
 @namespace    citrus
-@version      1.0.0
+@version      1.0.1
 @description  Keep YouTube's cinematic lighting on the transparent page
 ==/UserStyle== */
 
@@ -11,5 +11,9 @@
   ytd-watch-flexy[is-dark-theme] #cinematics,
   ytd-watch-grid[is-dark-theme] #cinematics {
     display: block !important;
+  }
+
+  #cinematics canvas {
+    mask-image: radial-gradient(farthest-side, #000 35%, transparent 100%) !important;
   }
 }
