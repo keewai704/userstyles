@@ -1,0 +1,83 @@
+/* ==UserStyle==
+@name         Claude transparent
+@namespace    citrus
+@version      1.0.0
+@description  Transparent glass UI for claude.ai
+==/UserStyle== */
+
+@-moz-document domain("claude.ai") {
+  :root,
+  .cds-root,
+  .cds-dark-scope {
+    color-scheme: dark !important;
+
+    --cds-page-bg: transparent !important;
+    --cds-surface-0: transparent !important;
+    --cds-surface-1: transparent !important;
+    --cds-surface-2: rgb(255 255 255 / 0.04) !important;
+    --cds-surface-3: rgb(255 255 255 / 0.06) !important;
+    --cds-surface-panel: rgb(255 255 255 / 0.04) !important;
+    --cds-surface-sidebar: transparent !important;
+    --cds-surface-popover: rgb(24 22 28 / 0.6) !important;
+    --cds-tooltip-bg: rgb(24 22 28 / 0.6) !important;
+    --cds-role-tooltip-bg: rgb(24 22 28 / 0.6) !important;
+    --cds-picture-tile-paper: rgb(255 255 255 / 0.04) !important;
+    --cds-editor-toolbar-fill: rgb(24 22 28 / 0.6) !important;
+    --cds-bg-editor-canvas: transparent !important;
+    --cds-radio-group-card-selected: rgb(37 125 224 / 0.16) !important;
+    --clint-surface-warm: rgb(255 255 255 / 0.06) !important;
+    --pane-tabs-ground: transparent !important;
+    --pane-strip-ground: transparent !important;
+
+    --cds-bg-tint-magenta-opaque: var(--cds-bg-tint-magenta) !important;
+    --cds-bg-tint-violet-opaque: var(--cds-bg-tint-violet) !important;
+    --cds-bg-tint-blue-opaque: var(--cds-bg-tint-blue) !important;
+    --cds-bg-tint-aqua-opaque: var(--cds-bg-tint-aqua) !important;
+    --cds-bg-tint-green-opaque: var(--cds-bg-tint-green) !important;
+    --cds-bg-tint-yellow-opaque: var(--cds-bg-tint-yellow) !important;
+    --cds-bg-tint-orange-opaque: var(--cds-bg-tint-orange) !important;
+    --cds-bg-tint-red-opaque: var(--cds-bg-tint-red) !important;
+
+    --cds-fill-card: rgb(255 255 255 / 0.05) !important;
+    --cds-fill-card-hover: rgb(255 255 255 / 0.09) !important;
+    --cds-fill-field: rgb(255 255 255 / 0.06) !important;
+    --cds-bg-user-message: rgb(255 255 255 / 0.07) !important;
+    --cds-border: rgb(255 255 255 / 0.08) !important;
+    --cds-ring-color: rgb(255 255 255 / 0.08) !important;
+    --cds-text-primary: rgb(255 255 255 / 0.95) !important;
+    --cds-text-secondary: rgb(255 255 255 / 0.66) !important;
+    --cds-text-muted: rgb(255 255 255 / 0.66) !important;
+    --cds-text-placeholder: rgb(255 255 255 / 0.5) !important;
+    --cds-backdrop: rgb(0 0 0 / 0.35) !important;
+  }
+
+  html,
+  body {
+    background: transparent !important;
+  }
+
+  [data-cds-overlay] {
+    border: 1px solid rgb(255 255 255 / 0.1) !important;
+    box-shadow: 0 12px 32px -8px rgb(0 0 0 / 0.45) !important;
+    backdrop-filter: blur(28px) saturate(1.5) !important;
+  }
+
+  [data-cds-overlay][role="menu"],
+  [data-cds-overlay][role="listbox"] {
+    border-radius: 12px !important;
+  }
+
+  .cds-menu-row {
+    border-radius: 8px !important;
+  }
+
+  .cds-menu-row[data-highlighted] {
+    background: rgb(255 255 255 / 0.1) !important;
+  }
+
+  .cds-dialog-card {
+    background: rgb(24 22 28 / 0.7) !important;
+    border: 1px solid rgb(255 255 255 / 0.1) !important;
+    backdrop-filter: blur(32px) saturate(1.5) !important;
+  }
+}
